@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبة الوزن المثالي IBW - مرجع صحي موثوق</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-content">
+        <div class="social-links">
+            <a href="#" class="social-item">Instagram</a>
+            <a href="#" class="social-item">Twitter</a>
+        </div>
+        <div class="brand-text">
+            <span>المنصة العربية للصحة والرشاقة</span>
+        </div>
+    </div>
+</nav>
+<nav class="navbar">
+    <div class="nav-content">
+        <div class="social-links">
+            <a href="https://www.instagram.com/x_.08s?igsh=MXNqMHdkMmJsN2ZjNw==" target="_blank" class="social-item">Instagram</a>
+            
+            <a href="https://t.me/Boness12" target="_blank" class="social-item">Telegram</a>
+        </div>
+        <div class="brand-text">
+            <span>المنصة العربية للصحة والرشاقة</span>
+        </div>
+    </div>
+</nav>
+<div class="main-wrapper">
+    <div class="calculator-container">
+        <div class="form-section">
+            <h1>حاسبة الوزن المثالي (IBW) ✨</h1>
+            <p class="subtitle">أدخلي بياناتكِ لمعرفة الوزن الأنسب لجسمكِ وصحتكِ.</p>
+            
+            <div class="input-group gender-group">
+                <label class="main-label">الجنس:</label>
+                <div class="radio-options">
+                    <input type="radio" name="gender" value="male" id="male" checked>
+                    <label for="male" class="radio-label">ذكر</label>
+                    
+                    <input type="radio" name="gender" value="female" id="female">
+                    <label for="female" class="radio-label">أنثى</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="height" class="main-label">الطول (سم):</label>
+                <input type="number" id="height" placeholder="مثلاً: 165">
+            </div>
+
+            <div class="input-group">
+                <label for="weight" class="main-label">الوزن الحالي (كجم):</label>
+                <input type="number" id="weight" placeholder="مثلاً: 65">
+            </div>
+            
+            <button onclick="calculateIdealWeight()" class="calc-btn">احسبي الوزن المثالي</button>
+            
+            <div id="result"></div>
+        </div>
+
+        <div class="image-section">
+            <img src="image3.jpg" alt="ميزان صحي احترافي">
+        </div>
+    </div>
+
+    <div class="info-container">
+        <div class="info-card">
+            <h3>ما هو الوزن المثالي (IBW)؟</h3>
+            <p>الوزن المثالي للجسم (Ideal Body Weight) هو الوزن الذي يعتبر الأنسب لصحة الفرد وبنيته الجسدية، ويُحسب بناءً على الطول والجنس. الوصول إلى هذا الوزن والحفاظ عليه يقلل بشكل كبير من مخاطر الإصابة بالأمراض المزمنة مثل السكري وضغط الدم وأمراض القلب.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>كيف نحسب الوزن المثالي؟</h3>
+            <p>نعتمد في هذه الحاسبة على **معادلة ديفاين (Devine Formula)**، وهي معادلة طبية قياسية تُستخدم عالمياً. تختلف المعادلة قليلاً بين الرجال والنساء نظراً للاختلافات الطبيعية في تكوين الجسم ونسبة الدهون والعضلات.</p>
+        </div>
+
+        <div class="info-card warning">
+            <h3>ملاحظة هامة</h3>
+            <p>الوزن المثالي هو مؤشر استرشادي فقط. لا يأخذ في الاعتبار كتلة العضلات أو توزيع الدهون. للحصول على تقييم صحي شامل، يُنصح دائماً باستشارة طبيب أو أخصائي تغذية.</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
